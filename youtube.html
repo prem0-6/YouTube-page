@@ -2,61 +2,38 @@
 <html>
     <head>
         <title>You tube </title>
-        <style>
+        <link rel="stylesheet"href="styles/video.css">
+        <link rel="stylesheet"href="styles/header.css">
 
-            .style-grid{
-                display: grid;
-                grid-template-columns: 1fr 1fr 1fr ;
-                column-gap: 20px;
-                row-gap: 20px;
-            }
-            .profile{
-                border: none;
-                border-radius: 50px;
-
-            }
-
-            .title{
-                font-family: Arial, Helvetica, sans-serif;
-                font-size: 14px;
-                font-weight: bold;
-                margin-bottom: 0px;
-                
-            }
-            .name{
-                color: gray;
-                font-family: Arial, Helvetica, sans-serif;
-                font-size: 12px;
-                margin-top: 10px;
-                margin-bottom: 0px;
-            }
-            .views-info{
-                color: gray;
-                font-family: Arial, Helvetica, sans-serif;
-                font-size: 12px;
-                margin-top: 0px;
-                margin-bottom: 0px;
-            }
-            .profile-div{
-                display: inline-block;
-                vertical-align: top;
-            }
-            .title-info{
-                display: inline-block;
-                vertical-align: top;
-
-            }
-            .info-overview-div{
-                margin-top: 10px;
-
-            }
-
-
-        </style>
     </head>
     <body>
-        <div>
-            <input type="text" placeholder="Search">
+        <div class="Header">
+            <div class="left-section">
+                <img
+                class="hamburger-menu"
+                src="icons/hamburger-menu (1).svg">
+                <img
+                class="youtube-logo"
+                src="icons/youtube-logo.svg">
+
+            </div>
+            <div class="middle-section">
+                <input 
+                class="search-bar"
+                type="text" placeholder="Search">
+                <button class="search-buttton">
+                    <img 
+                    class="search-icon"
+                    src="icons/search.svg">
+                </button>
+                <button class="voice-search-icon">
+                    <img 
+                    class="voice-search"
+                    src="icons/voice-search-icon.svg">
+                </button>
+            </div>
+            <div class="right-section">right-section</div>
+
         </div>
         <div class="style-grid">
             <div>
